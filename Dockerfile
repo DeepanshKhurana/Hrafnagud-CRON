@@ -8,7 +8,8 @@ RUN apt-get update && apt-get install -y \
     libxml2-dev \
     libpq-dev \
     libv8-dev \
-    libsodium-dev
+    libsodium-dev \
+    libgit2-dev
 
 COPY . /usr/local/Hrafnagud-CRON/
 
