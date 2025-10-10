@@ -60,7 +60,7 @@ process_get_api <- function(
   ...
 ) {
 
-  # Sys.sleep(10)
+  Sys.sleep(10)
 
   print(
     glue(
