@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 
-FROM rocker/r-ver:latest
+FROM rocker/r-ver:4.5.0
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libcurl4-gnutls-dev libssl-dev libxml2-dev libpq-dev \
